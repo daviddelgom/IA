@@ -1,0 +1,16 @@
+Bienvenido a la panaderia Colocate con pan
+
+Productos disponibles:
+Baguette: $1
+Cruasan: $0.5
+Tarta de queso: $20
+Pastel cumpleaños: $25
+Chapata: $1.5
+Pan integral: $30
+Agua: $0.5
+
+Horario de atención:
+Lunes a Viernes: 7:00 AM - 7:00 PM
+Sábado: 7:00 AM - 3:00 PM
+Domingo: 7:00 AM - 3:00 PM
+
